@@ -1,0 +1,1343 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* color for price and discount */
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    /* background-color: #171D25; */
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #3d4a5c;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #57677c;
+}
+
+:root {
+    --discount: #A1CD44;
+    --price: black;
+    --title: #f9f9f9;
+}
+
+/* header-one */
+
+#header-one {
+    background-color: #171D25;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+#about-header-one {
+    /* margin: 0px 450px; */
+    display: flex;
+    /* justify-content: space-between; */
+}
+
+#about-header-one img {
+    width: 190px;
+}
+
+.section-one {
+    display: flex;
+    align-items: center;
+    padding: 28px;
+    /* margin-right: 10px; */
+}
+
+.section-one img {
+    /* width: 190px; */
+}
+
+.section-one .title-section {
+    color: #f9f9f9;
+    font-size: 16px;
+    margin-left: 16px;
+    cursor: pointer;
+}
+
+/* popup for STORE */
+.popup-header-one {
+    color: #f9f9f9;
+    background-color: #48515e;
+    position: absolute;
+    top: 18px;
+    left: -9px;
+    z-index: 1;
+    display: none;
+}
+
+.popup-header-one p {
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.popup-header-one p:hover {
+    background-color: #d9d9d9;
+    color: #171A21;
+}
+
+#store:hover + .popup-header-one {
+    display: block;
+}
+
+.popup-header-one:hover {
+    display: block;
+}
+
+/* popup for COMMUNITY */
+.popup-header-two {
+    color: #f9f9f9;
+    background-color: #48515e;
+    position: absolute;
+    top: 18px;
+    left: 7px;
+    z-index: 1;
+    display: none;
+}
+
+.popup-header-two p {
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.popup-header-two p:hover {
+    background-color: #d9d9d9;
+    color: #171A21;
+}
+
+#community:hover + .popup-header-two {
+    display: block;
+}
+
+.popup-header-two:hover {
+    display: block;
+}
+
+/* --- */
+
+.login {
+    display: flex;
+    word-spacing: 10px;
+    justify-content: flex-end;
+    margin-left: 160px;
+}
+
+.login .install {
+    padding: 2px 10px;
+    font-size: 12px;
+    background-color: #6C9018;
+    color: white;
+    height: 30px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.login .title-login {
+    color: #f9f9f9;
+    font-size: 12px;
+    margin-right: 10px;
+    margin-top: 8px;
+}
+
+/* popup for language */
+.popup-header-language {
+    color: #f9f9f9;
+    background-color: #48515e;
+    position: absolute;
+    top: 21px;
+    left: 1250px;
+    z-index: 1;
+    display: none;
+}
+
+.popup-header-language p {
+    font-size: 14px;
+    padding: 10px 20px;
+    padding-right: 120px;
+    cursor: pointer;
+}
+
+.popup-header-language p:hover {
+    background-color: #d9d9d9;
+    color: #171A21;
+}
+
+#language:hover + .popup-header-language {
+    display: block;
+}
+
+.popup-header-language:hover {
+    display: block;
+}
+
+/* header-two */
+
+#video-header {
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+}
+
+#header-two {
+    display: flex;
+    justify-content: center;
+}
+
+#about-header-two .section-two {
+    background-color: rgb(32, 83, 152);
+    opacity: 0.8;
+    margin-top: 30px;
+    margin-bottom: 530px;
+    position: relative;
+}
+
+.section-two .title {
+    display: flex;
+}
+
+.section-two .section-title {
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+    padding: 8px 0px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#yourStore, #new, #cate, #points, #news, #labs {
+    position: relative;
+}
+
+#yourStore:hover .gradient {
+    background-image: linear-gradient(to right, rgb(102, 159, 220, 0.8), rgba(255,0,0,0));
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+#new:hover .gradient {
+    background-image: linear-gradient(to right, rgb(102, 159, 220, 0.8), rgba(255,0,0,0));
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+#points:hover .gradient {
+    background-image: linear-gradient(to right, rgb(102, 159, 220, 0.8), rgba(255,0,0,0));
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+#news:hover .gradient {
+    background-image: linear-gradient(to right, rgb(102, 159, 220, 0.8), rgba(255,0,0,0));
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+#labs:hover .gradient {
+    background-image: linear-gradient(to right, rgb(102, 159, 220, 0.8), rgba(255,0,0,0));
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+#cate:hover .gradient {
+    background-image: linear-gradient(to right, rgb(102, 159, 220, 0.8), rgba(255,0,0,0));
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+.section-two .space {
+    padding: 2px 150px;
+}
+
+.section-title:hover {
+    
+}
+
+/* popup for Your Store */
+.popup-header2-one {
+    color: #f9f9f9;
+    background-color: #48515e;
+    position: absolute;
+    top: 32px;
+    left: 0px;
+    z-index: 1;
+    display: none;
+}
+
+.popup-header2-one p {
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.popup-header2-one p:hover {   
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+#yourStore:hover + .popup-header2-one {
+    display: block;
+}
+
+.popup-header2-one:hover {
+    display: block;
+}
+
+/* popup for New & Noteworthy */
+.popup-header2-two {
+    color: #f9f9f9;
+    background-color: #48515e;
+    position: absolute;
+    top: 32px;
+    left: 111px;
+    z-index: 1;
+    display: none;
+}
+
+.popup-header2-two p {
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.popup-header2-two p:hover {   
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+#new:hover + .popup-header2-two {
+    display: block;
+}
+
+.popup-header2-two:hover {
+    display: block;
+}
+
+/* popup for Categories */
+.popup-header2-three {
+    color: #f9f9f9;
+    background-color: #48515e;
+    position: absolute;
+    top: 32px;
+    left: 276px;
+    z-index: 1;
+    display: none;
+}
+
+.popup-header2-three p {
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.popup-header2-three p:hover {   
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+#cate:hover + .popup-header2-three {
+    display: block;
+}
+
+.popup-header2-three:hover {
+    display: block;
+}
+
+/* --- */
+
+.search {
+
+}
+
+.search input {
+    background-color: #316282;
+    color: white;
+    position: absolute;
+    padding: 4px 10px;
+    right: 5px;
+    border: none;
+    padding-right: 20px;
+    top: 5px;
+}
+
+::placeholder {
+    color: #171D25;
+}
+
+.search img {
+    width: 22px;
+    position: absolute;
+    right: 4px;
+    top: 5px;
+}
+
+/* game-section-one */
+
+#game-section-one {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+#game-section-one #about-game-one {
+    position: relative;
+}
+
+#about-game-one #slide {
+    display: flex;
+    overflow-x: scroll;
+    width: 1160px;
+}
+
+#slide::-webkit-scrollbar{
+    display: none;
+}
+
+#about-game-one #game-list-one {
+    display: flex;
+
+}
+
+#game-list-one .game {
+    position: relative;
+}
+
+#game-list-one .discount-price {
+    display: flex;
+    font-size: 12px;
+    position: absolute;
+    bottom: 4px;
+    right: 16px;
+}
+
+#game-list-one .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+#game-list-one .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+#about-game-one .arrow {
+    border: solid #f9f9f9;
+    border-width: 0 7px 7px 0;
+    display: inline-block;
+    padding: 12px;
+}
+
+#about-game-one .left {
+    transform: rotate(135deg);
+    position: absolute;
+    top: 195px;
+    left: -58px;
+}
+
+#about-game-one .right {
+    transform: rotate(-45deg);
+    position: absolute;
+    top: 195px;
+    right: -58px;
+}
+
+/* game-discount */
+
+#game-discount {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 55px;
+}
+
+#game-discount #about-game-discount {
+    background-color: #F3D0A9;
+    width: 1150px;
+    height: 370px;
+    padding: 24px;
+    position: relative;
+}
+
+#about-game-discount #top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#about-game-discount .title {
+    color: #E3535B;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+#about-game-discount .description {
+    color: #371F00;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+#about-game-discount #viewAll {
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 2px 12px;
+    border: none;
+}
+
+#about-game-discount .discount-list {
+    display: flex;
+}
+
+.discount-list img {
+    width: 376px;
+}
+
+.discount-list .discount-price {
+    display: flex;
+    font-size: 12px;
+}
+
+.discount-list .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+.discount-list .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+#about-game-discount .arrow {
+    border: solid #f9f9f9;
+    border-width: 0 7px 7px 0;
+    display: inline-block;
+    padding: 12px;
+}
+
+#about-game-discount .left {
+    transform: rotate(135deg);
+    position: absolute;
+    top: 190px;
+    left: -38px;
+}
+
+#about-game-discount .right {
+    transform: rotate(-45deg);
+    position: absolute;
+    top: 190px;
+    right: -38px;
+}
+
+/* game-section-two */
+
+#game-section-two {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 55px;
+}
+
+#game-section-two #about-game-two {
+    width: 1200px;
+}
+
+#about-game-two #game-list-two {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#game-list-two .size-one {
+    width: 291px;
+}
+
+#game-list-two .size-two {
+    width: 392px;
+}
+
+#game-list-two .discount-price {
+    display: flex;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+#game-list-two .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+#game-list-two .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+.discount-price .free {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 14px;
+}
+
+/* game-section-three */
+
+#game-section-three {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 55px;
+}
+
+#game-section-three #about-game-three {
+    width: 1200px;
+}
+
+#about-game-three .title {
+    color: var(--title);
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+#about-game-three .description {
+    color: #F5F4F5;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+#about-game-three img {
+    width: 245px;
+}
+
+#about-game-three #game-list-three {
+    display: flex;
+    justify-content: space-between;
+}
+
+#game-list-three #game-list-left {
+
+}
+
+#game-list-left .inside-list {
+    background-color: rgb(171, 171, 171, 0.2);
+    padding: 30px;
+    width: 515px;
+    height: 358px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#game-list-three #game-list-right {
+
+}
+
+#game-list-right .inside-list {
+    background-color: rgb(171, 171, 171, 0.2);
+    padding: 30px;
+    width: 515px;
+    height: 358px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#game-list-three .more {
+    padding: 5px 14px;
+    font-weight: bold;
+    background-color: rgba(240, 240, 240, 0.8);
+    border: none;
+    border-radius: 2px;
+}
+
+#game-list-three .discount-price {
+    display: flex;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+#game-list-three .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+#game-list-three .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+/* categories */
+
+#categories {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+#categories #about-categories {
+    width: 1200px;
+    position: relative;
+}
+
+#about-categories .title {
+    font-size: 30px;
+    color: var(--title);
+    margin-bottom: 20px;
+}
+
+#about-categories #categories-list {
+    display: flex;
+}
+
+#categories-list #wrap {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#categories-list img {
+    width: 291px;
+}
+
+#container-one, #container-two, #container-three, #container-four {
+    position: relative;
+}
+
+#categories-list .title-categories {
+    font-size: 22px;
+    color: #f9f9f9;
+    position: absolute;
+    bottom: 30px;
+    left: 88px;
+    font-weight: bold;
+}
+
+#categories-list .gradient{
+    background-image: linear-gradient(to top, rgba(139,0,0,1), rgba(255,0,0,0));
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+}
+
+#about-categories .arrow {
+    border: solid #f9f9f9;
+    border-width: 0 7px 7px 0;
+    display: inline-block;
+    padding: 12px;
+}
+
+#about-categories .left {
+    transform: rotate(135deg);
+    position: absolute;
+    top: 175px;
+    left: -38px;
+}
+
+#about-categories .right {
+    transform: rotate(-45deg);
+    position: absolute;
+    top: 175px;
+    right: -38px;
+}
+
+/* game-section-four */
+
+#game-section-four {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+#game-section-four #about-game-four {
+    width: 1200px;
+}
+
+#about-game-four #game-list-four {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#game-list-four .size-one {
+    width: 291px;
+}
+
+#game-list-four .size-two {
+    width: 392px;
+}
+
+#game-list-four .discount-price {
+    display: flex;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+#game-list-four .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+#game-list-four .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+.discount-price .free {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 14px;
+}
+
+/* game-section-five */
+
+#game-section-five {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+#game-section-five #about-game-five {
+    width: 1200px;
+}
+
+#about-game-five img {
+    width: 245px;
+}
+
+#about-game-five #game-list-five {
+    display: flex;
+    justify-content: space-between;
+}
+
+#game-list-five #game-list-left {
+
+}
+
+#game-list-left #title-left {
+    font-size: 30px;
+    color: var(--title);
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+#game-list-left .inside-list {
+    background-color: rgb(171, 171, 171, 0.2);
+    padding: 30px;
+    width: 515px;
+    height: 358px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#game-list-five #game-list-right {
+
+}
+
+#game-list-right #title-right {
+    font-size: 30px;
+    color: var(--title);
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+#game-list-right .inside-list {
+    background-color: rgb(171, 171, 171, 0.2);
+    padding: 30px;
+    width: 515px;
+    height: 358px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#game-list-five .more {
+    padding: 5px 14px;
+    font-weight: bold;
+    background-color: rgba(240, 240, 240, 0.8);
+    border: none;
+    border-radius: 2px;
+}
+
+#game-list-five .discount-price {
+    display: flex;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+#game-list-five .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+#game-list-five .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+/* game-section-six */
+
+#game-section-six {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+#game-section-six #about-game-six {
+    width: 1200px;
+}
+
+#about-game-six img {
+    width: 270px;
+}
+
+#about-game-six #game-list-six {
+    display: flex;
+}
+
+#game-list-six .title {
+    font-size: 24px;
+    color: var(--title);
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+#game-list-six .inside-list {
+    background-color: rgb(171, 171, 171, 0.2);
+    padding: 30px;
+    width: 1140px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#game-list-six .more {
+    padding: 5px 16px;
+    font-weight: bold;
+    background-color: rgba(240, 240, 240, 0.8);
+    border: none;
+    border-radius: 2px;
+}
+
+#game-list-six .discount-price {
+    display: flex;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+#game-list-six .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+#game-list-six .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+/* game-section-seven */
+
+#game-section-seven {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+#game-section-seven #about-game-seven {
+
+    position: relative;
+}
+
+#about-game-seven .title {
+    font-size: 24px;
+    color: var(--title);
+    margin-bottom: 14px;
+    margin-left: 6px;
+}
+
+#about-game-seven #game-list-seven {
+    display: flex;
+}
+
+#about-game-seven .arrow {
+    border: solid #f9f9f9;
+    border-width: 0 7px 7px 0;
+    display: inline-block;
+    padding: 12px;
+}
+
+#about-game-seven .left {
+    transform: rotate(135deg);
+    position: absolute;
+    top: 235px;
+    left: -38px;
+}
+
+#about-game-seven .right {
+    transform: rotate(-45deg);
+    position: absolute;
+    top: 235px;
+    right: -38px;
+}
+
+/* game-section-eight */
+
+#game-section-eight {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+#game-section-eight #about-game-eight {
+    width: 1200px;
+}
+
+#about-game-eight img {
+    width: 245px;
+}
+
+#about-game-eight #game-list-eight {
+    display: flex;
+    justify-content: space-between;
+}
+
+#game-list-eight #game-list-left {
+
+}
+
+#game-list-left-eight #title-left {
+    font-size: 30px;
+    color: var(--title);
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+#game-list-left-eight #description-left {
+    font-size: 20px;
+    color: #f9f9f9;
+    margin-left: 10px;
+    margin-bottom: 20px;
+}
+
+#game-list-eight .inside-list {
+    background-color: rgb(171, 171, 171, 0.2);
+    padding: 30px;
+    width: 515px;
+    height: 358px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#game-list-eight #game-list-right {
+
+}
+
+#game-list-right-eight #title-right {
+    font-size: 30px;
+    color: var(--title);
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+#game-list-right-eight #description-right {
+    font-size: 20px;
+    color: #f9f9f9;
+    margin-left: 10px;
+    margin-bottom: 20px;
+}
+
+#game-list-right--eight .inside-list {
+    background-color: rgb(171, 171, 171, 0.2);
+    padding: 30px;
+    width: 515px;
+    height: 358px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#game-list-eight .more {
+    padding: 5px 14px;
+    font-weight: bold;
+    background-color: rgba(240, 240, 240, 0.8);
+    border: none;
+    border-radius: 2px;
+}
+
+#game-list-eight .discount-price {
+    display: flex;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+#game-list-eight .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+#game-list-eight .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+/* game-section-nine */
+
+#game-section-nine {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 55px;
+}
+
+#game-section-nine #about-game-nine {
+    width: 1200px;
+}
+
+#about-game-nine img {
+    width: 270px;
+}
+
+#about-game-nine #game-list-nine {
+    display: flex;
+}
+
+#game-list-nine .title {
+    font-size: 24px;
+    color: var(--title);
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+#game-list-nine .inside-list {
+    background-color: rgb(171, 171, 171, 0.2);
+    padding: 30px;
+    width: 1140px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#game-list-nine .more {
+    padding: 5px 16px;
+    font-weight: bold;
+    background-color: rgba(240, 240, 240, 0.8);
+    border: none;
+    border-radius: 2px;
+}
+
+#game-list-nine .discount-price {
+    display: flex;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+#game-list-nine .discount {
+    background-color: var(--discount);
+    padding: 2px 5px;
+}
+
+#game-list-nine .price {
+    color: #f9f9f9;
+    background-color: var(--price);
+    padding: 3px 10px;
+}
+
+.price .original {
+    color: #747474;
+}
+
+/* game-section-ten */
+
+#game-section-ten {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+#game-section-ten #about-game-ten {
+    width: 1200px;
+}
+
+#about-game-ten #game-choose {
+    color: #3994BC;
+    display: flex;
+    font-size: 10px;
+}
+
+#game-choose .title-choose {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#about-game-ten #game-list-ten {
+
+}
+
+#game-list-ten .one {
+    display: flex;
+    background-color: #203647;
+    margin-bottom: 10px;
+}
+
+.one .left-side {
+    margin-left: 10px;
+    padding: 10px;
+}
+
+.left-side .game-name {
+    color: #f9f9f9;
+}
+
+.left-side .game-genre {
+    color: #45586a;
+}
+
+.one .right-side {
+    display: flex;
+    margin-left: auto;
+    padding: 10px 16px;
+    align-items: center;
+}
+
+#game-list-ten .discount-price {
+    display: flex;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+#game-list-ten .discount {
+    background-color: #68942b;
+    color: #B3EE11;
+    padding: 2px 5px;
+    font-size: 20px;
+    margin-right: 16px;
+}
+
+#game-list-ten .price {
+    color: #f9f9f9;
+}
+
+#game-list-ten .original {
+    color: #747474;
+    font-size: 12px;
+    margin-left: 21px;
+}
+
+/* footer-section */
+
+#footer-section {
+    background-color: #171A21;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+#footer-section #about-footer {
+    width: 1200px;
+    height: 100%;
+    padding-top: 45px;
+}
+
+#about-footer #inside-footer {
+    display: flex;
+}
+
+#inside-footer #footer-text {
+    color: #f9f9f9;
+    font-size: 12px;
+}
+
+#about-footer #bottom-footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 20px;
+}
+
+#bottom-footer a {
+    color: #f9f9f9;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+#bottom-footer p {
+    color: #f9f9f9;
+    font-size: 12px;
+}
+
+
+
+
+

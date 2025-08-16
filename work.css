@@ -1,0 +1,271 @@
+/* responsive */
+
+/* header-one */
+@media(max-width: 1200px){
+    .section-one {
+        display: none;
+    }
+
+    #about-header-one {
+        display: flex;
+        justify-content: center;
+    }
+
+    .login {
+        display: none;
+    }
+
+}
+
+/* header-two */
+@media(max-width: 1000px){
+    #about-header-two .section-two {
+        margin-bottom: 100px;
+    }
+
+    .section-two .title {
+        display: flex;
+        flex-direction: column;
+        padding-right: 500px;
+    }
+
+    .popup-header2-one {
+        color: #f9f9f9;
+        background-color: #48515e;
+        position: absolute;
+        top: 0px;
+        left: 250px;
+        z-index: 1;
+        display: none;
+    }
+
+    .popup-header2-two {
+        color: #f9f9f9;
+        background-color: #48515e;
+        position: absolute;
+        top: 32px;
+        left: 250px;
+        z-index: 1;
+        display: none;
+    }
+
+    .popup-header2-three {
+        color: #f9f9f9;
+        background-color: #48515e;
+        position: absolute;
+        top: 64px;
+        left: 250px;
+        z-index: 1;
+        display: none;
+    }
+}
+
+/* game-section-one */
+@media(max-width: 1250px){
+    #about-header-two .section-two {
+        margin-bottom: 220px;
+    }
+
+    .game img {
+        width: 220px;
+    }
+
+    #about-game-one #slide {
+        width: 695px;
+    }
+
+    #about-game-one .left {
+        top: 120px;
+    }
+
+    #about-game-one .right {
+        top: 120px;
+    }
+
+    #game-list-one .discount-price {
+        font-size: 8px;
+    }
+}
+
+
+/* game-discount */
+@media(max-width: 1200px){
+    #game-discount #about-game-discount {
+        height: auto;
+        width: 700px;
+    }
+
+    #about-game-discount .discount-list {
+        flex-direction: column;
+    }
+
+    #about-game-discount .title {
+        font-size: 30px;
+    }
+
+    #about-game-discount .description {
+        font-size: 12px;
+    }
+
+    #about-game-discount .discount-list {
+        align-items: center;
+    }
+
+    #about-game-discount .arrow {
+        display: none;
+    }
+}
+
+/* game-section-two */
+@media(max-width: 1200px){
+    #game-list-two {
+        justify-content: center;
+    }
+}
+
+/* game-section-three */
+@media(max-width: 1200px){
+    #about-game-three .container-text {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #about-game-three #game-list-three {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #game-list-three #game-list-left {
+        margin-bottom: 60px;
+    }
+
+    #game-list-three #game-list-right {
+        margin-bottom: 60px;
+    }
+}
+
+/* categories */
+@media(max-width: 1200px){
+    #about-categories #categories-list {
+        align-items: center;
+    }
+
+    #categories-list #wrap {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #about-categories .container-text {
+        display: flex;
+        justify-content: center;
+    }
+
+    #wrap img {
+        margin-right: 5px;
+    }
+}
+
+/* game-section-four */
+
+/* game-section-five */
+@media(max-width: 1200px){
+    #about-game-five #game-list-five {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #game-list-five #game-list-left {
+        margin-bottom: 40px;
+    }
+
+    #game-list-left .container-text {
+        display: flex;
+        justify-content: center;
+    }
+
+    #about-game-five #game-list-right {
+        margin-bottom: 55px;
+    }
+
+    #game-list-right .container-text {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+/* game-section-six */
+@media(max-width: 1200px){
+    #game-list-six .container-text {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+/* game-section-seven */
+@media(max-width: 1200px){
+    #game-list-seven img {
+        width: 220px;
+    }
+
+    #about-game-seven .left {
+        top: 120px;
+    }
+
+    #about-game-seven .right {
+        top: 120px;
+    }
+
+    #about-game-seven #game-list-seven {
+        justify-content: center;
+    }
+
+    #about-game-seven .container-text {
+        display: flex;
+        justify-content: center;
+    }
+
+    #about-game-seven .left {
+        top: 155px;
+    }
+
+    #about-game-seven .right {
+        top: 155px;
+    }
+}
+
+/* game-section-right */
+@media(max-width: 1200px){
+    #about-game-eight #game-list-eight {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #game-list-eight #game-list-left-eight {
+        margin-bottom: 40px;
+    }
+
+    #game-list-left-eight .container-text {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #about-game-eight #game-list-right-eight {
+        margin-bottom: 55px;
+    }
+
+    #game-list-right-eight .container-text {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* game-section-nine */
+@media(max-width: 1200px){
+    #game-list-nine .container-text {
+        display: flex;
+        justify-content: center;
+    }
+}
